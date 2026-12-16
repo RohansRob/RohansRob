@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **ReactJs** 
 
-- 💬 Ask me about **Python , NodeJs , JavaScript**
+- 💬 Ask me about **Performance Marketing , Market analysis , JavaScript**
 
 - 📫 How to reach me **rohanav1998@gmail.com &
                       www.linkedin.com/in/rohan-rawat-059573146/**              
